@@ -60,9 +60,9 @@ export const projects: Project[] = [
       'Booking state machine: booked, waitlisted, checked in, no-show, cancelled',
       'Waitlist promotion and reminders as background jobs through an outbox',
       'Multi-tenant, OIDC login with member and staff roles',
-      'Tests against real PostgreSQL (Testcontainers), CI, Prometheus and Grafana',
+      'Tests against real SQL Server (Testcontainers), CI, Prometheus and Grafana',
     ],
-    stack: ['.NET 10', 'ASP.NET Core', 'EF Core', 'PostgreSQL', 'React', 'TypeScript', 'Docker'],
+    stack: ['.NET 10', 'ASP.NET Core', 'EF Core', 'SQL Server', 'Keycloak', 'React', 'TypeScript', 'Docker'],
   },
   {
     name: 'AI job application tracker',
