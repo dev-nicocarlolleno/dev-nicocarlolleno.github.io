@@ -35,7 +35,7 @@ export const skills: { group: string; items: string[] }[] = [
   },
   {
     group: 'Operations and AI',
-    items: ['Prometheus', 'Grafana / Loki', 'OpenID Connect / JWT', 'Claude API with human approval'],
+    items: ['Prometheus', 'Grafana / Loki', 'OpenID Connect / JWT', 'LLM integration (Claude, OpenAI, Gemini) with human approval'],
   },
 ]
 
